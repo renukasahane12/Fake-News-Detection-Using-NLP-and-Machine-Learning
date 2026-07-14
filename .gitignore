@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pkl
+.venv/
+env/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+dataset/WELFake_Dataset.csv
